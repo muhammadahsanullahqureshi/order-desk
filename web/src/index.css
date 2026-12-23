@@ -1,0 +1,35 @@
+:root { color-scheme: light; --line: #d9dee5; --muted: #586474; --accent: #0b5cad; font: 16px/1.5 system-ui, sans-serif; color: #17202b; background: #f5f7f9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: center; padding: 12px 24px; background: #17324d; color: #fff; }
+nav { display: flex; gap: 20px; }
+nav a { color: #d5e2ef; text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+nav a[aria-current] { color: #fff; border-color: #fff; }
+main, footer { max-width: 1040px; margin: 0 auto; padding: 16px 24px; }
+footer, .note { color: var(--muted); font-size: 14px; }
+h1 { font-size: 24px; margin: 8px 0 16px; }
+a { color: var(--accent); }
+form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 16px; }
+label { display: grid; gap: 4px; font-size: 14px; color: var(--muted); }
+input, select, button { font: inherit; height: 38px; padding: 0 10px; border: 1px solid #8a96a5; border-radius: 6px; background: #fff; color: #17202b; }
+button { padding: 0 16px; cursor: pointer; }
+button:not([type]):not(.pager button) { background: var(--accent); border-color: var(--accent); color: #fff; }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid #7db4ea; outline-offset: 2px; }
+.scroll { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.scroll[aria-busy='true'] { opacity: .6; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px 14px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tbody:last-child tr:last-child td, tfoot * { border-bottom: 0; }
+thead th { font-size: 14px; color: var(--muted); }
+.number { text-align: right; font-variant-numeric: tabular-nums; }
+.status { padding: 2px 10px; border-radius: 99px; font-size: 14px; background: #e6eaef; }
+.status.New { background: #dcebfb; color: #0a4480; }
+.status.Paid { background: #fdf0cf; color: #6a4a00; }
+.status.Shipped { background: #dcf3e3; color: #13562b; }
+.status.Cancelled { background: #fbe1df; color: #86211a; }
+.pager { display: flex; gap: 16px; align-items: center; margin: 16px 0; }
+.bar { width: 35%; min-width: 120px; }
+.bar div { height: 14px; background: var(--accent); border-radius: 3px; }
+.hidden { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+[role='alert'] { color: #86211a; }

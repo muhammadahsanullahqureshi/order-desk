@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/api/">
+    <Project Path="api/OrderDesk.Api.csproj" />
+  </Folder>
+  <Folder Name="/bench/">
+    <Project Path="bench/OrderDesk.Bench.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderDesk.Tests.csproj" />
+  </Folder>
+</Solution>
